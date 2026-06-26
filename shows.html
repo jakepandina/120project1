@@ -1,0 +1,121 @@
+<html>
+<head>
+    
+    <title>Upcoming Shows</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <style>
+        #header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 40px;
+            border: 2px solid black;
+        }
+        #logo {
+            font-family: 'Alfa Slab One', sans-serif;
+        }
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+        .nav-link {
+            text-decoration: none;
+        }
+        .header-button {
+            vertical-align: middle;
+        }
+        #title {
+            vertical-align: center;
+            text-align: center;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #e6e6e6;
+        }
+
+        table {
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border: 2px solid black;
+            border-collapse: separate;
+            border-spacing: 20px 10px;
+        }
+        #footer {
+            display: flex;
+            align-items: center;
+            padding: 10px 40px;
+            border: 2px solid black;
+            justify-content: space-evenly;
+        }
+        .contact-info {
+            display: flex;
+            gap: 5px;
+        }
+
+
+    </style>
+</head>
+<body>
+    
+    <div id="header"> 
+        <!-- Change this to logo eventually -->
+        <h2 id="logo">Tiny Diner</h2> 
+        
+       
+        <nav>
+            <!-- Link going to the About page -->
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="shows.html" class="nav-link">Upcoming Shows</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="merch.html" class="nav-link">Merch</a>
+        </nav>
+
+    </div>
+    <h2 style="font-family: 'Alfa Slab One', sans-serif; text-align: center;">Upcoming Shows</h2>
+    <div id="table">
+        <table>
+            <tr>
+                <td>July 4th, 2026</td>
+                <td>8PM @ <a href="https://www.stoneponyonline.com/", target="_blank"> The Stone Pony</a>, Asbury Park, NJ</td>
+            </tr>
+
+            <tr>
+                <td>July 21st, 2026</td>
+                <td>8PM @ <a href="https://tavernonthelake.net/", target="_blank">Tavern on the Lake</a>, Hightstown, NJ</td>
+            </tr>
+            <tr>
+                <td>August 27th, 2026</td>
+                <td>8PM @ <a href="https://www.johnandpeters.com/", target="_blank">John and Peter's</a>, New Hope, PA</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+    </div>
+
+    <div id="footer">
+        <div class="contact-info">
+            <img src="images/facebook.svg"/>
+            <p>@TinyDiner</p>
+        </div>
+        <div class="contact-info">
+            <img src="images/instagram.svg"/>
+            <p>@TinyDiner</p>
+        </div>
+        <div class="contact-info">
+            <img src="images/mail.svg"/>
+            <p>tinydiner@gmail.com</p>
+        </div>
+        
+    </div>
+
+</body>
+</html>

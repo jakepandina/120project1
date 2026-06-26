@@ -1,0 +1,90 @@
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    border: 2px solid black;
+}
+#logo {
+    font-family: 'Alfa Slab One', sans-serif;
+}
+nav {
+    display: flex;
+    gap: 30px;
+}
+.nav-link {
+    text-decoration: none;
+}
+.header-button {
+    vertical-align: middle;
+}
+#title {
+
+    text-align: center;
+    color: white;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #e6e6e6;
+}
+#footer {
+    display: flex;
+    align-items: center;
+    padding: 10px 40px;
+    border: 2px solid black;
+    justify-content: space-evenly;
+}
+.contact-info {
+    display: flex;
+    gap: 5px;
+}
+
+#banner {
+    background-image: url("images/band.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#show-button {
+    display: inline-block;
+    color: #fff;
+    padding: 10px;
+    border: 2px solid #fff;
+    text-decoration: none;
+}
+
+#about {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#next-show {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#book-section {
+    text-align: center;
+    margin: 20px;
+}
+
+#book-button {
+    display: inline-block;
+    font-size: 30px;
+    border: 2px solid #000;
+}
+
+.black-button {
+    text-decoration: none;
+    color: #0d2bd8;
+    
+    padding: 10px 20px;
+
+}

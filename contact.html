@@ -1,0 +1,148 @@
+<html>
+<head>
+    
+    <title>Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <style>
+        #header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 40px;
+            border: 2px solid black;
+        }
+        #logo {
+            font-family: 'Alfa Slab One', sans-serif;
+        }
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+        .nav-link {
+            text-decoration: none;
+        }
+        .header-button {
+            vertical-align: middle;
+        }
+        #title {
+            vertical-align: center;
+            text-align: center;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #e6e6e6;
+        }
+
+        #contact_page {
+             text-align: center;
+        }
+
+        #the_form {
+            text-align: center;
+        }
+
+        /* Format the form as two columns */
+        #form-label {
+            display:inline-block;
+            text-align: right;
+            vertical-align: top;
+            margin-right: 10px;
+        }
+
+        #form-element {
+            display:inline-block;
+            vertical-align: top;
+        } 
+
+        /* Adjust vertical sizing */
+        #form-label label{
+            display:block;
+            margin-bottom: 5px; 
+        }
+        #form-element select, #form-element input {
+            display:block;
+            margin-bottom: 2.5px;
+        }
+
+        #the_request {
+            width: 300px;
+            height: 120px;
+            padding: 5px;
+            vertical-align: top;
+        }
+
+        #footer {
+            display: flex;
+            align-items: center;
+            padding: 10px 40px;
+            border: 2px solid black;
+            justify-content: space-evenly;
+        }
+        .contact-info {
+            display: flex;
+            gap: 5px;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    
+    <div id="header"> 
+        <!-- Change this to logo eventually -->
+        <h2 id="logo">Tiny Diner</h2> 
+        
+       
+        <nav>
+            <!-- Link going to the About page -->
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="shows.html" class="nav-link">Upcoming Shows</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="merch.html" class="nav-link">Merch</a>
+        </nav>
+
+    </div>
+    <div id="contact_page">
+        <h2 style="font-family: 'Alfa Slab One', sans-serif;">Contact Us</h2>
+    <p>Fill out this form with your name, email, and request, and we'll get back to
+        you as soon as we can.
+    </p>
+    </div>
+    
+    <form method="get" action="#", id="the_form">
+        <div id="form-label">
+            <label>Name: </label>
+            <label>Email: </label>
+            <label>Request:</label>
+        </div>
+        <div id="form-element">
+            <input type="text" name="name" id="the_name"/> 
+            <input type="text" name="email" id="the_email"/> 
+            <textarea name="request" id="the_request"></textarea>
+            <input type="submit"/>
+        </div>
+    </form>
+
+    <div id="footer">
+        <div class="contact-info">
+            <img src="images/facebook.svg"/>
+            <p>@TinyDiner</p>
+        </div>
+        <div class="contact-info">
+            <img src="images/instagram.svg"/>
+            <p>@TinyDiner</p>
+        </div>
+        <div class="contact-info">
+            <img src="images/mail.svg"/>
+            <p>tinydiner@gmail.com</p>
+        </div>
+        
+    </div>
+</body>
+</html>
